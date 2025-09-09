@@ -1,0 +1,43 @@
+from io import BytesIO
+from PIL import Image
+import requests
+import re
+import base64
+
+for i in range(0, 1):
+    '''
+    URL = ""
+    
+    headers = {
+    }
+    
+    params = {
+        '' : f""
+    }
+    
+    cookies = {
+    }
+        
+    params = "&".join("%s=%s" % (k,v) for k,v in params.items())
+    response = requests.get(URL, params=params)
+    '''
+    
+    '''
+    encode_image = ""
+    
+    data = base64.b64decode(encode_image)
+    
+    byte = BytesIO(data)
+    
+    img = Image.open(byte)
+    img.save("C:\\Users\\사용자\\Downloads\\file.png")
+    '''
+    
+    '''
+    encode_video = ""
+    
+    data = base64.b64decode(encode_video)
+    
+    with open("C:\\Users\\사용자\\Downloads\\decoded_video.mp4", "wb") as f:
+        f.write(data)
+    '''
